@@ -4,7 +4,27 @@ A scalable, full-stack **Data Structures and Algorithms (DSA) learning and inter
 
 The platform provides a structured environment for practicing DSA questions, managing user progress, submitting reviews, and tracking leaderboard rankings. Its backend follows a distributed microservices architecture with centralized API routing and dynamic service discovery.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Java-21-orange?style=for-the-badge\&logo=openjdk)" />   \<img src="[https://img.shields.io/badge/Spring%20Boot-Microservices-6DB33F?style=for-the-badge&logo=springboot](https://img.shields.io/badge/Spring%20Boot-Microservices-6DB33F?style=for-the-badge\&logo=springboot)" />   \<img src="[https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge&logo=react](https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge\&logo=react)" />   \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge\&logo=postgresql)" />   \<img src="[https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker](https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge\&logo=docker)" /> \</p>
+
+<p align="center">
+
+![Java 21](https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-Microservices-6DB33F?style=for-the-badge&logo=springboot)
+![React](https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge&logo=react)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql)
+![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker)
+
+</p>
+
+<p align="center">
+  <a href="https://dsa-practice-sheet-frontend.onrender.com/">
+    <strong>🌐 Live Application</strong>
+  </a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/ashish9753">
+    <strong>GitHub Profile</strong>
+  </a>
+</p>
+
 
 \<p align="center">   \<a href="[https://dsa-practice-sheet-frontend.onrender.com/](https://dsa-practice-sheet-frontend.onrender.com/)">\<strong>🌐 Live Application\</strong>\</a> •   \<a href="[https://github.com/ashish9753](https://github.com/ashish9753)">\<strong>GitHub Profile\</strong>\</a> \</p>
 
