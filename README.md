@@ -26,7 +26,14 @@ The platform provides a structured environment for practicing DSA questions, man
 </p>
 
 
-\<p align="center">   \<a href="[https://dsa-practice-sheet-frontend.onrender.com/](https://dsa-practice-sheet-frontend.onrender.com/)">\<strong>🌐 Live Application\</strong>\</a> •   \<a href="[https://github.com/ashish9753](https://github.com/ashish9753)">\<strong>GitHub Profile\</strong>\</a> \</p>
+<p align="center">
+  <a href="https://dsa-practice-sheet-frontend.onrender.com/">
+    <strong>🌐 Live Application</strong>
+  </a>
+  <a href="https://github.com/ashish9753">
+    <strong>GitHub Profile</strong>
+  </a>
+</p>
 
 ---
 
